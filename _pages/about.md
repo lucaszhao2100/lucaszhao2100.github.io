@@ -40,7 +40,7 @@ I obtained my B.Eng. in Resources Prospecting Engineering, with a specialization
 
   3. **Cross-band Super-Resolution for Mineral Mapping** — Developed a deep-learning method for cross-band image super-resolution to support alteration mineral information extraction; published as first author in *International Journal of Applied Earth Observation and Geoinformation*.
 
-  4. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; first-author manuscript submitted.
+  4. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; published as first author in *Land*.
 
 ## 🔥 News
 * 📢📢 **[Dec 2026]** 📢📢 **My first-author paper, Mapping Annual Dynamics of Aquatic Macrophytes in Baiyangdian Wetland (2000–2024) Using Landsat Time Series and Deep Learning, has been accepted for publication in *Land*.**
