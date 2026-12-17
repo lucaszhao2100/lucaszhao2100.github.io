@@ -43,13 +43,15 @@ I obtained my B.Eng. in Resources Prospecting Engineering, with a specialization
   4. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; first-author manuscript submitted.
 
 ## 🔥 News
-* 📢📢 **[Jul 2026]** 📢📢 **Joined the research group of Dr. Jing Cheng at the College of Environmental Sciences and Engineering, Peking University, as a Research Assistant.**
+* 📢📢 **[Dec 2026]** 📢📢 **My first-author paper, Mapping Annual Dynamics of Aquatic Macrophytes in Baiyangdian Wetland (2000–2024) Using Landsat Time Series and Deep Learning, has been accepted for publication in *Land*.**
+
+* [Jul 2026] Joined the research group of Dr. Jing Cheng at the College of Environmental Sciences and Engineering, Peking University, as a Research Assistant.
 
 * [May 2026] Successfully passed the double-blind review and final defense of my master’s thesis, Temporal Scale Extension of LAI Products Derived from Satellite Observations Using Deep Neural Networks.
 
 * [Dec 2025] Our paper, An Enhanced CycleGAN to Derive Temporally Continuous NDVI from Sentinel-1 SAR Images, was published online in *Remote Sensing*.[[See Publication](https://www.mdpi.com/2072-4292/18/1/56)]
 
-* [Sep 2025] My first first-author paper, Alteration Mineral Information Extraction Based on Image Super-Resolution Technology, was published online in *International Journal of Applied Earth Observation and Geoinformation*.[[See Publication](https://www.sciencedirect.com/science/article/pii/S1569843225005199)]
+* [Sep 2025] My first-author paper, Alteration Mineral Information Extraction Based on Image Super-Resolution Technology, was published online in *International Journal of Applied Earth Observation and Geoinformation*.[[See Publication](https://www.sciencedirect.com/science/article/pii/S1569843225005199)]
 
 * [Aug 2025] Presented Time-Scale Extension Algorithm of MUSES LAI Products Using Image Super-Resolution at *IGARSS 2025* in Brisbane, Australia.[[See Talk](/talks/2025-igarss-muses-lai)]
 
