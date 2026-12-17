@@ -1,0 +1,11 @@
+# Allow Google Search
+User-agent: Googlebot
+Allow: /
+
+# Allow Bing Search
+User-agent: Bingbot
+Allow: /
+
+# Disallow all other crawlers
+User-agent: *
+Disallow: /
