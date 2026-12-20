@@ -26,17 +26,17 @@ redirect_from:
 
 🧑‍🎓 About Me
 =====
-I am a Research Assistant in [Dr. Jing Cheng’s](http://scholar.pku.edu.cn/jingcheng) research group at the College of Environmental Sciences and Engineering, Peking University.
+I am currently a Research Assistant in [Dr. Jing Cheng’s](http://scholar.pku.edu.cn/jingcheng) research group at the College of Environmental Sciences and Engineering, Peking University.
 
-I received my M.Eng. in Remote Sensing Science and Technology from Beijing Normal University in June 2026. During my master’s studies, I was supervised by [Prof. Zhiqiang Xiao](https://geot.bnu.edu.cn/Public/htm/news/5/172.html) and worked as a member of the [MUSES](https://muses.bnu.edu.cn/) team.
+I received my M.Eng. in Remote Sensing Science and Technology from Beijing Normal University in June 2026, where I was supervised by [Prof. Zhiqiang Xiao](https://geot.bnu.edu.cn/Public/htm/news/5/172.html) and was a member of the [MUSES](https://muses.bnu.edu.cn/) team.
 
-I obtained my B.Eng. in Resources Prospecting Engineering, with a specialization in solid mineral exploration, from the China University of Geosciences (Beijing) in June 2023. I graduated with the distinction of Outstanding Graduate and completed my undergraduate thesis under the supervision of [Prof. Gongwen Wang](https://www.researchgate.net/profile/Gongwen-Wang).
+I received my B.Eng. in Resources Prospecting Engineering from China University of Geosciences (Beijing) in June 2023, graduating with the distinction of Outstanding Graduate.
 
 ## 🌟 Research Highlights
 
   1. **Global Agricultural System Mapping** — Developing spatially and temporally consistent global agricultural datasets for 1990–2025 from multi-source Earth observation data, with a focus on long-term changes in cropland use, agricultural management, and productivity.
 
-  2. **Long-term LAI Reconstruction** — Developed deep-learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information.
+  2. **Long-term LAI Extension** — Developed deep learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information.
 
   3. **Cross-band Super-Resolution for Mineral Mapping** — Developed a deep-learning method for cross-band image super-resolution to support alteration mineral information extraction; published as first author in *International Journal of Applied Earth Observation and Geoinformation*.
 
