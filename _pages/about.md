@@ -28,9 +28,7 @@ redirect_from:
 =====
 I am currently a Research Assistant in [Dr. Jing Cheng’s](http://scholar.pku.edu.cn/jingcheng) research group at the College of Environmental Sciences and Engineering, Peking University.
 
-I received my M.Eng. in Remote Sensing Science and Technology from Beijing Normal University in June 2026, where I was supervised by [Prof. Zhiqiang Xiao](https://geot.bnu.edu.cn/Public/htm/news/5/172.html) and was a member of the [MUSES](https://muses.bnu.edu.cn/) team.
-
-I received my B.Eng. in Resources Prospecting Engineering from China University of Geosciences (Beijing) in June 2023, graduating with the distinction of Outstanding Graduate.
+I received my M.Eng. in Remote Sensing Science and Technology from Beijing Normal University in June 2026, where I was supervised by [Prof. Zhiqiang Xiao](https://geot.bnu.edu.cn/Public/htm/news/5/172.html) and was a member of the [MUSES](https://muses.bnu.edu.cn/) team. I received my B.Eng. in Resources Prospecting Engineering from China University of Geosciences (Beijing) in June 2023, graduating with the distinction of Outstanding Graduate.
 
 ## 🌟 Research Highlights
 
