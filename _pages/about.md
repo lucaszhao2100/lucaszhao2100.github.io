@@ -32,17 +32,17 @@ I received my M.Eng. in Remote Sensing Science and Technology from Beijing Norma
 
 ## 🌟 Research Highlights
 
-  1. **Global Agricultural System Mapping** — Developing spatially and temporally consistent global agricultural datasets for 1990–2025 from multi-source Earth observation data, with a focus on long-term changes in cropland use, agricultural management, and productivity.
+  1. **Cross-band Super-Resolution for Mineral Mapping** — Developed a deep-learning method for cross-band image super-resolution to support alteration mineral information extraction; published as first author in *International Journal of Applied Earth Observation and Geoinformation*.
 
-  2. **Long-term LAI Extension** — Developed deep learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information.
+  2. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; published as first author in *Land*.
 
-  3. **Cross-band Super-Resolution for Mineral Mapping** — Developed a deep-learning method for cross-band image super-resolution to support alteration mineral information extraction; published as first author in *International Journal of Applied Earth Observation and Geoinformation*.
-
-  4. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; published as first author in *Land*.
+  3. **Long-term LAI Extension** — Developed deep learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information.
+    
+  4. **Global Agricultural System Mapping** — Developing spatially and temporally consistent global agricultural datasets for 1990–2025 from multi-source Earth observation data, with a focus on long-term changes in cropland use, agricultural management, and productivity. (Manuscript submitted)
 
 ## 🔥 News
 
-- 📢 **[Dec 2026] My first-author paper, Mapping Annual Dynamics of Aquatic Macrophytes in Baiyangdian Wetland (2000–2024) Using Landsat Time Series and Deep Learning, has been accepted for publication in *Land*.**
+- 📢 **[Dec 2026]** My first-author paper, Mapping Annual Dynamics of Aquatic Macrophytes in Baiyangdian Wetland (2000–2024) Using Landsat Time Series and Deep Learning, has been accepted for publication in *Land*.
 
 - [Jul 2026] Joined the research group of Dr. Jing Cheng at the College of Environmental Sciences and Engineering, Peking University, as a Research Assistant.
 
