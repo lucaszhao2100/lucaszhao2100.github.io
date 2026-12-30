@@ -36,9 +36,9 @@ I received my M.Eng. in Remote Sensing Science and Technology from Beijing Norma
 
   2. **Long-term Wetland Ecosystem Monitoring** — Combined Landsat time series, deep learning, and field observations to map annual aquatic-macrophyte dynamics in Baiyangdian Wetland from 2000 to 2024; published as first author in *Land*.
 
-  3. **Long-term LAI Extension** — Developed deep learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information.
+  3. **Long-term LAI Extension** — Developed deep learning approaches for spatial downscaling and temporal extension of satellite-derived LAI products, incorporating lagged meteorological information. (Manuscript submitted)
     
-  4. **Global Agricultural System Mapping** — Developing spatially and temporally consistent global agricultural datasets for 1990–2025 from multi-source Earth observation data, with a focus on long-term changes in cropland use, agricultural management, and productivity. (Manuscript submitted)
+  4. **Global Agricultural System Mapping** — Developing spatially and temporally consistent global agricultural datasets for 1990–2025 from multi-source Earth observation data, with a focus on long-term changes in cropland use, agricultural management, and productivity.
 
 ## 🔥 News
 
